@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="42dc4a91-55b4-4f5b-bf4f-cc8034dc6cd3" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Dockerfile" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/__main__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/config.env" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/configs/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/configs/beta.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/configs/config.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/configs/db.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/configs/log.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/database.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/images/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/images/thumbnail.jpeg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/lang/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/lang/__users__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/lang/arb.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/lang/eng.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/lang/frn.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/lang/hnd.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/lang/ita.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/lang/spn.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/lang/uzb.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/libgenesis/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/libgenesis/download.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/libgenesis/requirements.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/libgenesis/search.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/libgenesis/utils.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/logger.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/pdf.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/__check__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/action_inline/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/action_inline/default.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/action_inline/get_pdf.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/action_inline/in_bot.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/action_inline/search_query.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/action_inline/select_pdf.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/admin.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/ban.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/__aio__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/__index__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/callback.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/file_process/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/file_process/blackAndWhitePdf.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/file_process/combinePages.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/file_process/compressPDF.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/file_process/decryptPDF.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/file_process/deletePDFPg.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/file_process/drawPDF.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/file_process/encryptPDF.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/file_process/formatPDF.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/file_process/invertPDF.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/file_process/link.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/file_process/mergePDF.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/file_process/messagePDF.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/file_process/metadataPDF.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/file_process/ocrPDF.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/file_process/partPDF.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/file_process/pdfFooter.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/file_process/pdfHeader.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/file_process/pdfToImages.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/file_process/previewPDF.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/file_process/renamePDF.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/file_process/rotatePDF.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/file_process/saturatePDF.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/file_process/splitPDF.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/file_process/stampPDF.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/file_process/textPDF.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/file_process/threePagesToOne.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/file_process/threePagesToOneH.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/file_process/twoPagesToOne.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/file_process/twoPagesToOneH.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/file_process/urlRemover.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/file_process/watermark45.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/file_process/watermarkPDF.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/file_process/zipTarPDF.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/file_process/zoomPDF.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/nabilanavab.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/callBack/refresh.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/commands.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/document.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/generate.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/photo.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/settings.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/start.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/textToPdf/FONT_LIBRARY/3Dumb.ttf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/textToPdf/FONT_LIBRARY/AlexBrush-Regular.ttf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/textToPdf/FONT_LIBRARY/Archistico_Bold.ttf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/textToPdf/FONT_LIBRARY/Archistico_Simple.ttf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/textToPdf/FONT_LIBRARY/ArianaVioleta-dz2K.ttf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/textToPdf/FONT_LIBRARY/Branda-yolq.ttf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/textToPdf/FONT_LIBRARY/Calligraffiti.ttf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/textToPdf/FONT_LIBRARY/Conquest-8MxyM.ttf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/textToPdf/FONT_LIBRARY/DancingScript-Regular.otf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/textToPdf/FONT_LIBRARY/DejaVuSans.ttf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/textToPdf/FONT_LIBRARY/FFF_Tusj.ttf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/textToPdf/FONT_LIBRARY/GreatVibes-Regular.otf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/textToPdf/FONT_LIBRARY/Kristi.ttf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/textToPdf/FONT_LIBRARY/Pacifico.ttf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/textToPdf/FONT_LIBRARY/WinterSong-owRGB.ttf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/textToPdf/IMAGES/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/textToPdf/IMAGES/black.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/textToPdf/IMAGES/folded.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/textToPdf/IMAGES/sanscrit.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/textToPdf/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/textToPdf/callBack.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/textToPdf/command.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/textToPdf/handler.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/url.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/dm/waste.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/group/document.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/group/start.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/utils/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/utils/caption.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/utils/fncta.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/utils/render.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/utils/util.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/plugins/utils/work.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/requirements.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/run.sh" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/setup.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ILovePDF/update.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../LICENSE" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../docker-compose.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../heroku.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../pyproject.toml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../start.sh" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+        <option value="Dockerfile" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="36ZtR8seCVHXoNiBhhCfma4uhsG" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-dfff61a61320-9cdd278e9d02-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-251.25410.159" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="42dc4a91-55b4-4f5b-bf4f-cc8034dc6cd3" name="Changes" comment="" />
+      <created>1765225910956</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1765225910956</updated>
+    </task>
+    <servers />
+  </component>
+</project>
